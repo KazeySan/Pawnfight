@@ -1,6 +1,4 @@
 # Pawnfight
-Open source code of browser game PAWNFIGHT!!!
-
 A 5×5 chess variant featuring a custom-built AI opponent powered by the Minimax algorithm.
 Best played on Windows, may be buggy on MacOS.
 
