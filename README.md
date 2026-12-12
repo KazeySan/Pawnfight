@@ -1,5 +1,5 @@
 # Pawnfight
-A 5×5 chess variant featuring a custom-built AI opponent powered by the Minimax algorithm.
+A 5×5 chess variant featuring an AI opponent powered by the Minimax algorithm.
 Best played on Windows, may be buggy on MacOS.
 
 Play against an AI that attempts to crush you ☆*: .｡. o(≧▽≦)o .｡.:*☆
